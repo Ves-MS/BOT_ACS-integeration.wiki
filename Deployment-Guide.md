@@ -1,4 +1,4 @@
-**To begin with:**
+**Prerequisites:**
 
 An Azure subscription where you can create the following kind of resources:
 
