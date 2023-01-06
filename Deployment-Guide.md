@@ -34,19 +34,19 @@ An Azure subscription where you can create the following kind of resources:
 ![1](https://user-images.githubusercontent.com/66280211/211037773-a137c892-96cd-457c-a946-218cfe95fe09.png)
 
 
-1. Click on the "Register" button.
+7. Click on the "Register" button.
 
-1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
+8. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
 ![2](https://user-images.githubusercontent.com/66280211/211068947-0a7407da-89e5-42a7-bf63-f8cbfb157e7d.png)
 
 
-1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select Expires as "24 months". Click "Add".
+9. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select Expires as "24 months". Click "Add".
 
 ![3](https://user-images.githubusercontent.com/66280211/211037971-248e622b-42cd-4e78-8fdb-7012a2f725dc.png)
 
 
-1. Once the client secret is created, copy its **Value**, please take a note of the secret as it will be required later. **NOTE: Make note of the key as it will be masked later**
+10. Once the client secret is created, copy its **Value**, please take a note of the secret as it will be required later. **NOTE: Make note of the key as it will be masked later**
 
 At this point you have 3 unique values:
 
