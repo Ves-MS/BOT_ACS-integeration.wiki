@@ -60,30 +60,22 @@ We recommend that you copy these values into a text file, using an application l
 
 ### Step 2: Deploy to your Azure subscription
 
-1. Download the AZ custom Deployment Template from [here](https://github.com/Ves-MS/EchoBot/blob/master/Echobot_template.json)
+1. Click on the "Deploy to Azure" button below.
 
-1. Log in to Azure Portal
+[Deploy to Azure](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FVes-MS%2FEchoBot%2Fmaster%2FEchobot_template.json)
 
-1. Search for **"Deploy a custom template"**
+2. When prompted, log in to your Azure subscription.
 
-![4](https://user-images.githubusercontent.com/66280211/211042294-62123136-82ab-4dfd-b92b-69cb7ecedfc3.png)
-
-
-1. Select Load File and upload the custom template downloaded from first step of this section
-
-![5](https://user-images.githubusercontent.com/66280211/211042321-cbdda6b7-ad9e-4fda-a238-e604f3c573b2.png)
-
-
-1. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
+3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
 
 ![6](https://user-images.githubusercontent.com/66280211/211042728-dda555ea-1517-408e-bf02-2d1738570545.png)
 
 
-1. Select a subscription and resource group. We recommend creating a new resource group.
+4. Select a subscription and resource group. We recommend creating a new resource group.
 
-1. Enter a "Base Resource Name", which the template uses to generate names for the other resources. The app service names [Base Resource Name], must be available. For example, if you select **echotest** as the base name, the names **echotest** must be available (not taken); otherwise, the deployment will fail with a Conflict error. Remember the base resource name that you selected. We will need it later.
+5. Enter a "Base Resource Name", which the template uses to generate names for the other resources. The app service names [Base Resource Name], must be available. For example, if you select **echotest** as the base name, the names **echotest** must be available (not taken); otherwise, the deployment will fail with a Conflict error. Remember the base resource name that you selected. We will need it later.
 
-1. Fill in the various IDs in the template:
+6. Fill in the various IDs in the template:
 
 * **Bot Client ID:** The application (client) ID registered in Step 1.
 
@@ -91,9 +83,9 @@ We recommend that you copy these values into a text file, using an application l
 
 * **Tenant Id:** The tenant ID registered in Step 1. If your Microsoft Teams tenant is same as Azure subscription tenant, then we would recommend to keep the default values.
 
-1. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
+7. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 
-1. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 20 minutes for the deployment to finish.
+8. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 20 minutes for the deployment to finish.
 
 
 ![7](https://user-images.githubusercontent.com/66280211/211042899-3780ce25-82b7-4b54-9e46-fab71e815843.png)
