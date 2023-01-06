@@ -62,7 +62,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1. Click on the "Deploy to Azure" button below.
 
-[Deploy to Azure](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FVes-MS%2FEchoBot%2Fmaster%2FEchobot_template.json)
+[Deploy to Azure](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FVes-MS%2FBOT_ACS-integeration%2Fmaster%2FEchobot_template.json)
 
 2. When prompted, log in to your Azure subscription.
 
