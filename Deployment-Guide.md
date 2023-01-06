@@ -91,23 +91,43 @@ We recommend that you copy these values into a text file, using an application l
 ![7](https://user-images.githubusercontent.com/66280211/211042899-3780ce25-82b7-4b54-9e46-fab71e815843.png)
 
 
+### Step 3: Set up authentication for the app
 
 
+1. Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps)
+
+1. Enter the Bot client id created in Step 1 under Owned applications search box.
+
+1. Click on the application (this should be the same application registered in step 1)
+
+1. Under left menu, select Authentication under Manage section.
+
+1. Select 'Accounts in any organizational directory (Any Azure AD directory - Multitenant)' under Supported account types and click "+Add a platform".
+
+1. On the flyout menu, Select "Web"
+
+![8](https://user-images.githubusercontent.com/66280211/211086388-c9aaad5a-faa0-4a3d-8eb6-a0987c231f1a.png)
+
+7. Add **Redirect URI:** Enter %redirectUri%from the template deployment output for the **URL e.g.https://[baseresourcename].azurefd.net/signin-simple-end**`and select the check boxes "Access tokens" and "ID tokens"and then click "Configure" button and the bottom
+
+![9](https://user-images.githubusercontent.com/66280211/211086784-aa747a6e-56fd-498e-ae6b-2e34adc890de.png)
 
 
+### Step 4: Configure the BOT channel with ACS Endpoint
 
+1. Go back to the BOT resource group
 
+1. Select the BOT resource from the list and select Channel configuration from the left pane
 
+![10](https://user-images.githubusercontent.com/66280211/211087904-1473fbfb-15a4-4392-b12a-0e0a75641669.png)
 
+3. Choose the Azure Communication Services Channel 
 
+![12](https://user-images.githubusercontent.com/66280211/211087940-fddc4786-093d-4b8f-a507-57f197a19552.png)
 
+4. Connect your ACS endpoint (part of prerequisites)
 
-
-
-
-
-
-
+![13](https://user-images.githubusercontent.com/66280211/211088014-24d152ed-bf30-4f5b-85a9-35baa33fb627.png)
 
 
 
