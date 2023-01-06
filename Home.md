@@ -1,6 +1,6 @@
 ### Welcome to the BOT_ACS integration lab demo
 
-This lab is to help users to deploy a custom BOT and explain more about linking to the ACS channel.
+This lab is to help users to deploy a custom BOT and connect the ACS endpoint to the Bot channel.
 
 **Prerequisites:**
 
