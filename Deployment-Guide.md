@@ -21,7 +21,7 @@ An Azure subscription where you can create the following kind of resources:
 
 1. Register one Azure AD applications in your tenant's directory: for the bot and tab app authentication.
 
-1. Log in to the Azure Portal for your subscription, and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
+1. Log in to the Azure Portal for your subscription and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
 
 1. Click on "New registration" and create an Azure AD application.
 
@@ -38,7 +38,7 @@ An Azure subscription where you can create the following kind of resources:
 
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-![2](https://user-images.githubusercontent.com/66280211/211037907-41dbbc1f-3e45-4b43-929f-24fcdc6f8c94.png)
+![2](https://user-images.githubusercontent.com/66280211/211068947-0a7407da-89e5-42a7-bf63-f8cbfb157e7d.png)
 
 
 1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select Expires as "24 months". Click "Add".
