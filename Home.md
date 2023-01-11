@@ -10,7 +10,6 @@ This lab is to help users to deploy a custom BOT and connect the ACS endpoint to
 * App service plan
 * Bot channels registration
 * Azure storage account
-* Azure search
 * Application Insights
 
 2. Ensure you have a working ACS deployment 
