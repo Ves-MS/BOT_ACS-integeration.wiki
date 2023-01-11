@@ -10,8 +10,6 @@ An Azure subscription where you can create the following kind of resources:
 
 * Azure storage account
 
-* Azure search
-
 * Application Insights
 
 * A copy of the Workplace Awards app GitHub [REPO](https://github.com/Ves-MS/EchoBot)
