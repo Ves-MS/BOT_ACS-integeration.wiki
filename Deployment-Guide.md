@@ -34,7 +34,7 @@ An Azure subscription where you can create the following kind of resources:
 
 7. Click on the "Register" button.
 
-8. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
+8. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**, **Tenant ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
 ![2](https://user-images.githubusercontent.com/66280211/211068947-0a7407da-89e5-42a7-bf63-f8cbfb157e7d.png)
 
